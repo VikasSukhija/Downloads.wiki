@@ -137,4 +137,7 @@ Downloads https://techwizard.cloud/downloads/
 <li><a href="https://techwizard.cloud/2014/08/02/disable-ad-users-in-bulk/" target="_blank" rel="noopener">Disable AD users in Bulk</a></li>
 <li><a href="https://techwizard.cloud/2015/12/26/export-dhcp-statistics/" target="_blank" rel="noopener">Export DHCP Statistics</a></li>
 <li><a href="https://techwizard.cloud/2013/09/27/install-sharepoint-2010-language-packs/" target="_blank" rel="noopener">Install SharePoint 2010 Language packs</a></li>
+<li><a href="https://techwizard.cloud/2021/05/04/active-directory-health-check-v2/" target="_blank" rel="noopener">Active Directory Health Check V2</a></li>
+<li><a href="https://techwizard.cloud/2021/05/23/office-365-license-assignment-dates/" target="_blank" rel="noopener">Office 365 License Assignment Dates</a></li>
+<li><a href="https://techwizard.cloud/2021/05/31/available-team-numbers-report/" target="_blank" rel="noopener">Available Team Numbers Report</a></li>
 </ul>
