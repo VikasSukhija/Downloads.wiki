@@ -147,4 +147,5 @@ Downloads https://techwizard.cloud/downloads/
 <li><a href="https://techwizard.cloud/2021/09/24/azuread-application-report/" target="_blank" rel="noopener">AzureAD Application Report</a></li>
 <li><a href="https://techwizard.cloud/2021/10/24/azuread-application-cert-and-secret-expiry-alert/" target="_blank" rel="noopener">AzureAD Application Cert and Secret Expiry Alert</a></li>
 <li><a href="https://techwizard.cloud/2021/11/06/powerapps-dlp-policy-exclude-teams-environments-script/" target="_blank" rel="noopener">Powerapps DLP Policy &ndash; Exclude Teams Environments Script</a></li>
+<li><a href="https://techwizard.cloud/2022/01/29/password-expiry-email-alert-counter-days-left/" target="_blank" rel="noopener">Password Expiry Email Alert Counter Days Left</a></li>
 </ul>
