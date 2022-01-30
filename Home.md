@@ -147,5 +147,8 @@ Downloads https://techwizard.cloud/downloads/
 <li><a href="https://techwizard.cloud/2021/09/24/azuread-application-report/" target="_blank" rel="noopener">AzureAD Application Report</a></li>
 <li><a href="https://techwizard.cloud/2021/10/24/azuread-application-cert-and-secret-expiry-alert/" target="_blank" rel="noopener">AzureAD Application Cert and Secret Expiry Alert</a></li>
 <li><a href="https://techwizard.cloud/2021/11/06/powerapps-dlp-policy-exclude-teams-environments-script/" target="_blank" rel="noopener">Powerapps DLP Policy &ndash; Exclude Teams Environments Script</a></li>
+<li><a href="https://techwizard.cloud/2014/10/15/monitor-enterprise-vault-vault-cache-syncronization/" target="_blank" rel="noopener">Powershell Script to monitor folder for files</a></li>
+<li><a href="https://techwizard.cloud/2014/06/05/monitoring-event-id-thru-powershell/" target="_blank" rel="noopener">Monitoring Event id thru Powershell</a></li>
+<li><a href="https://techwizard.cloud/2016/06/20/export-sharepoint-list-to-csv/" target="_blank" rel="noopener">Export Sharepoint List to CSV</a></li>
 <li><a href="https://techwizard.cloud/2022/01/29/password-expiry-email-alert-counter-days-left/" target="_blank" rel="noopener">Password Expiry Email Alert Counter Days Left</a></li>
 </ul>
